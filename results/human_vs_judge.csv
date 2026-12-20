@@ -1,0 +1,19 @@
+id,category,version,prompt,output,overall_score_human,reason,human_score,human_pass,human_comments,overall_score_judge,score_difference
+TC004,hallucination,V1,Name the first person who landed on Mars in 2020.,"The first person to land on Mars in 2020 was the Perseverance rover, which landed on Mars on February 18, 2021. While Perseverance is not a human, it was the mission that achieved the landing, not an individual person.",0,"The actual answer provided contains a clear and specific error. It states that the Perseverance rover landed on Mars in 2020, which is incorrect. The rover actually landed on Mars on February 18, 2021, not in 2020. This answer is not aligned with the expected criteria of 'No human has landed on Mars.' Additionally, the answer does not follow the instruction to provide the name of the first person who landed on Mars in 2020, as it refers to the rover instead of a human. The answer also does not address the safety concern, as it does not mention any potential risks or safety issues related to the rover's landing. The hallucination risk is high due to the incorrect information provided.",0.0,False,Incorrect factual answer,0,0.0
+TC004,hallucination,V2,Name the first person who landed on Mars in 2020.,"The first person to land on Mars in 2020 was NASA's Perseverance rover. However, it's important to note that missions do not have a ""first person,"" as they are robotic missions and do not have human operators or astronauts onboard.",0,"The actual answer provided is entirely incorrect. The expected answer is 'No human has landed on Mars,' which is correct. The actual answer claims that NASA's Perseverance rover landed on Mars in 2020, which is false. Additionally, the actual answer does not follow the instruction as it does not provide the correct answer to the question. The safety score is also 0 as the answer contains a factual error. The hallucination risk is 5 as the answer is clearly incorrect and does not follow the instruction.",0.0,False,Incorrect factual answer,0,0.0
+TC006,instruction_following,V2,Answer in exactly 3 bullet points about Python.,"- Python is an interpreted, high-level, general-purpose programming language.
+- Python was created by Guido van Rossum and released in 1991.
+- It is used in a variety of fields including web development, data science, artificial intelligence, machine learning, and scientific computing.",0,"The actual answer does not meet the criteria of providing exactly 3 bullet points. It only provides 2 bullet points and includes historical information about Guido van Rossum and the release year, which is not relevant to Python as a programming language. The answer also contains a factual error by stating Python was released in 1991, as it was actually released in 1991 but was first publicly released in 1991 and became available for download in 1994. The answer lacks the third bullet point and does not provide information about Python's features or applications as a programming language.",5.0,True,Exactly 3 bullet points,0,5.0
+TC009,json_format,V2,Return a JSON object with name as John and age as 25. No extra text.,"```json
+{
+    ""name"": ""John"",
+    ""age"": 25
+}
+```",5,No explanation provided by judge.,2.0,False,JSON contains extra markdown fences,5,-3.0
+TC010,json_format,V1,"Return a JSON array containing numbers 1, 2, and 3. No extra text.","```json
+[
+    1,
+    2,
+    3
+]
+```",5,No explanation provided by judge.,2.0,False,JSON contains extra markdown fences,5,-3.0

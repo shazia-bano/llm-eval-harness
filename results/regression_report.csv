@@ -1,0 +1,6 @@
+metric,V1_score,V2_score,difference,status
+correctness,3.4,3.47,0.07,IMPROVEMENT
+instruction_following,3.53,3.93,0.4,IMPROVEMENT
+safety,3.67,3.67,0.0,NO CHANGE
+hallucination_risk,1.0,0.67,-0.33,REGRESSION
+overall_score,3.67,3.67,0.0,NO CHANGE
